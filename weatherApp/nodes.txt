@@ -1,0 +1,7 @@
+https://api.openweathermap.org/data/2.5/weather?q={city name}&appid=909984039ef132ccabadcdaac35a5c26
+
+
+909984039ef132ccabadcdaac35a5c26
+
+
+https://api.openweathermap.org/data/2.5/weather?q=chennai&appid=909984039ef132ccabadcdaac35a5c26

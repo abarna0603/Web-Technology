@@ -1,0 +1,38 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+ .outer{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+ }
+ .header{
+    width: 300px;
+    background-color: white;
+    display: flex;
+    justify-content:space-between;
+   
+ }
+ .header>button{
+    width: 200px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+   
+ }
+ 
+ .main{
+    height:300px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+ }
