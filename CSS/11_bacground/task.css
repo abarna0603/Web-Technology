@@ -1,0 +1,122 @@
+*{
+   padding: 0; 
+   margin: 0;
+   box-sizing: border-box;
+}
+.inner1{
+     height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  
+    
+    background-image: url(https://th.bing.com/th/id/OIP.FgGWSRnfc58-g_Hw__glrAHaEo?rs=1&pid=ImgDetMain&cb=idpwebp2&o=7&rm=3);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+.inner1>h1{
+    color: white;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+    text-shadow: 0px 4px 6px rgb(0, 0,0,0.5);
+}
+.inner1>p{
+    color: white;
+    text-transform: capitalize;
+    
+}
+.inner2{
+     height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  
+    
+    background-image: url(https://th.bing.com/th/id/OIP.rkoZZyGKiywR1xd-WW3jbAHaEO?rs=1&pid=ImgDetMain&cb=idpwebp2&o=7&rm=3);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+    background-attachment: fixed;
+
+
+}
+.inner2>h1{
+    color: white;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+}
+.inner2>p{
+    color: white;
+    text-transform: capitalize;
+    
+}
+.inner3{
+     height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  
+    
+    background-image: url(https://th.bing.com/th/id/OIP.-EgxmN52qH7_v62klUUgMgE8DF?rs=1&pid=ImgDetMain&cb=idpwebp2&o=7&rm=3);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+background-attachment: fixed;
+
+}
+.inner3>h1{
+    color: white;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+}
+.inner3>p{
+    color: white;
+    text-transform: capitalize;
+    
+}
+.inner4{
+     height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  
+    
+    background-image: url(https://wallup.net/wp-content/uploads/2019/09/919132-sunrise-sunset-lake-reflection.jpg);
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+    background-attachment:fixed   ;
+
+
+
+}
+.inner4>h1{
+    color: white;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: uppercase;
+}
+.inner4>p{
+    color: white;
+    text-transform: capitalize;
+
+    text-align: justify;
+}

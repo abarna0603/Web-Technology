@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.con2{
+ height: 400px;   
+ width: 600px;
+ background-color: red;
+}
+/*.con2>.box2{
+    height: 200px;
+    width: 300px;
+    background-color: yellow;
+}*/
+.con2>.box2{
+    height: 70%;
+    width: 50%;
+    background-color: yellow;
+}
+.con1{
+    background-color: rgb(95, 18, 228);
+    width: 60vw;
+    height: 50vh;
+}

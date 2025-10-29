@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.box1{
+    height: 100px;
+    width: 300px;
+    background-color: yellow;
+   /* float: left;*/
+   float: right;
+}
+
+.box2{
+    height: 200px;
+     background-color: red;
+}
+.box3{
+    height: 100px;
+    width: 300px;
+    background-color: yellow;
+    float: left;
+   /* float: right;*/
+
+}
+.box4{
+    height: 200px;
+    background-color: red;
+   clear: both;
+}
+h1{
+    text-align: center;
+    text-transform: capitalize;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}

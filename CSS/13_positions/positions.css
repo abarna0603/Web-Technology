@@ -1,0 +1,131 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+nav{
+    height: 10vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    z-index: 3;
+
+}
+nav>ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+nav>h1{
+    letter-spacing: 1,2px;
+    color: orangered;
+}
+nav>ul>li{
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.5s ease-in;
+}
+nav>ul>li:hover{
+    color: red;
+}
+section{
+display: flex;
+align-items: center;
+justify-content: center;
+height: 100vh;
+
+background-color: antiquewhite;
+
+
+}
+section>.container{
+  height:350px;
+  width: 450px;
+  background-color: white;
+  border: 0px 4px 5px;
+  box-shadow: 2px 8px 6px rgba(0, 0, 0, 0.5);
+  position: relative;
+ 
+}
+#b1{
+    height: 45px;
+    width: 45px;
+    background-color:red;
+
+    color: white;
+   /* position:relative:
+   left:30px;
+   bottom:10px*/
+   position: absolute;
+   right: 0px;
+   bottom: 0px;
+}
+#b2{
+    height: 50px;
+    width: 50px;
+    background-color:blue;
+   color: white;
+   position: absolute;
+   right: 0;
+}
+#b3{
+    height: 55px;
+    width: 55px;
+    background-color:blueviolet;
+    color: white;
+    position: absolute;
+    left: 50%;
+    top:50%;
+    transform: translate(-50%,-50%);
+
+
+}
+#b4{
+    height: 60px;
+    width: 60px;
+    background-color:aqua;
+    color: white;
+    position: absolute;
+    bottom: 0;
+}
+#b5{
+    height: 75px;
+    width:75px;
+    background-color:rgb(26, 137, 216);
+    
+}
+article{
+display: flex;
+align-items: center;
+justify-content: space-around;
+height: 300px;
+box-sizing: border-box;
+
+background-color:black;
+
+    
+}
+article>.b2{
+    height: 240px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ 
+    border-radius: 20px;
+    box-shadow: 0 4px 5px black;
+    background-color: white;
+
+ 
+}
+.b2>img{
+     width: 200px;
+    height: 150px;
+  
+}

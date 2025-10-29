@@ -1,0 +1,119 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+  .outer{
+     height: 100vh;
+     background: linear-gradient( black,red);
+     color: white;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+    
+    }
+    .outer>.inner{
+        width: 80vw;
+        height: 70vh;
+       
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+
+    }
+    .inner>.box{
+      /*  border: 2px solid black;*/
+      box-shadow: 1px 4px 6px black;
+        background-size: cover;
+        background-position: top;
+        transition: all 2s 1.3s ease-in;
+        cursor: pointer;
+    }
+    .inner>#b1{
+        grid-row: span 2;
+        
+        background-image: url(https://images.pexels.com/photos/29442882/pexels-photo-29442882.jpeg) ;
+        border-top-left-radius:20px ;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: black;
+        font-size: 30px;
+        text-shadow: 0px 2px white;
+    }
+    .inner>#b4{
+        grid-column: span 2 ;
+        background-image: url(https://images.pexels.com/photos/9470493/pexels-photo-9470493.jpeg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: black;
+        font-size: 30px;
+        text-shadow: 0px 2px white;
+    }
+    .inner>#b2{
+        background-image: url(https://images.pexels.com/photos/8364340/pexels-photo-8364340.jpeg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: black;
+        font-size: 30px;
+        text-shadow: 0px 2px white;
+        
+    }
+    .inner>#b3{
+        background-image: url(https://images.pexels.com/photos/788200/pexels-photo-788200.jpeg);
+
+        border-top-right-radius:20px ;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: black;
+        font-size: 30px;
+        text-shadow: 0px 2px white;
+
+    }
+    .inner>#b5{
+        background-image: url(https://images.pexels.com/photos/2214386/pexels-photo-2214386.jpeg);
+        border-bottom-left-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: black;
+        font-size: 30px;
+        text-shadow: 0px 2px white;
+
+    }
+    .inner>#b6{
+        background-image: url(https://images.pexels.com/photos/813269/pexels-photo-813269.jpeg);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: black;
+        font-size: 30px;
+        text-shadow: 0px 2px white;
+
+    }
+    .inner>#b7{
+        background-image: url(https://images.pexels.com/photos/35061/travel-morocco-erfoud-sand-dune.jpg);
+        border-bottom-right-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        color: black;
+        font-size: 30px;
+        text-shadow: 0px 2px white;
+
+    }
+    .inner>.box:hover{
+        background-position: center;
+
+    }
+   

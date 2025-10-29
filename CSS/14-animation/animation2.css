@@ -1,0 +1,101 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+.outer{
+    height: 100vh;
+    background:linear-gradient(to right,blue,white);
+    display: flex;
+   justify-content: space-around;
+   align-items: center;
+
+
+}
+.card1{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   background-color: rgb(10, 11, 11);
+}
+.card2{
+    height: 300px;
+    width: 300px;
+    border: 3px solid white;
+    border-radius: 50%;
+     animation: spinning 1s linear infinite;
+}
+.card3{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    width: 300px;
+   /* border: 3px solid green;*/
+    gap: 10px;
+}
+.card1>.circle{
+    height: 100px;
+    width: 100px;
+    border-top: 3px solid rgb(255, 13, 13);
+    border-radius: 50%;
+  
+    animation: spinning 1s linear infinite;
+}
+@keyframes  spinning {
+   
+    form{
+      transition:rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+    
+}
+.card2>.c2{
+    height: 100px;
+    width: 100px;
+    border: 2px solid white;
+    border-radius: 50%;
+   
+    
+}
+
+.card3>.c3{
+    height: 30px;
+    width: 30px;
+    border: 2px solid rgb(127, 23, 218);
+    background-color: white;
+    border-radius: 50%;
+    animation: down_up 4s ease-in infinite ;
+    
+}
+#t1{
+    background-color: red;
+    animation-delay: 0.1s;
+}
+#t2{
+    background-color: blue;
+    animation-delay: 0.2s;
+}
+#t3{
+    background-color: rgb(80, 231, 29);
+    animation-delay: 0.3s;
+}
+#t4{
+    background-color: rgb(230, 20, 174);
+    animation-delay: 0.4s;
+}
+
+@keyframes down_up {
+    from{
+      transform: translateY(10px);
+    }
+    to{
+        transform: translateY(-10px);
+    }
+}
+
+

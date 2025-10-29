@@ -1,0 +1,70 @@
+/* pseudo is single : and its elemets are :: */
+nav{
+    background-color: aquamarine;
+}
+nav>h2:hover{
+ color: rgb(65, 35, 236);
+ text-decoration: underline;
+ font-style: italic;
+}
+header{
+    height: 200px;
+    background-color: aqua;
+}
+header>h1{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+header > h1:active{
+    color: rgb(163, 252, 69);
+}
+section{
+    background-color: blanchedalmond;
+}
+section >h1:nth-child(2){
+    color: blue;
+}
+section >p:nth-child(6){
+    background-color: rgb(180, 112, 243);
+}
+ /*li{list-$}*10*/
+ section>ol>li:nth-child(2n){
+    background-color:rgb(122, 127, 236) ;
+ }
+ section>ol>li:nth-child(2n+1){
+    background-color: rgb(233, 233, 105);
+ }
+ article> h1{
+    text-align: center;
+    text-transform: capitalize;
+    letter-spacing: 1.2px;
+ }
+ article>p{
+    font-size: 20px;
+    text-align:justify;
+ }
+ article>p::first-letter{
+    font-size: 50px;
+ }
+ article>p::first-line{
+    font-style: italic;
+ }
+ article>h1::before{
+    content: "***";
+    color: rgb(43, 0, 255);
+ }
+ article>h1::after{
+    content: "!!";
+    color: rgb(251, 20, 20);
+ }
+ article::selection{
+    background-color: rgba(29, 8, 23, 0.916);
+    color: red;
+ }
+ article>ol>li::marker{
+    color: rgb(255, 0, 0);
+ }
+ article>ol>li:nth-child(2n+1)::marker{
+    color: blue;
+ }

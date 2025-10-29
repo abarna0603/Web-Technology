@@ -1,0 +1,26 @@
+#nav{
+    background-color: rgb(217, 239, 151);
+    height: 100px;
+}
+.main{
+    height: 350px;
+    background-color: aqua;
+}
+#nav>h2{
+    color: rgb(114, 7, 244);
+    font-style: italic;
+}
+.main>p{
+    font-size: 20px;
+}
+.main>p>span{
+    font-weight: bold;
+    text-decoration: underline;
+    background-color: rgb(148, 217, 21);
+}
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.main>ol{
+    color: blue;
+}

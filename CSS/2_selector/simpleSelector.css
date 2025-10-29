@@ -1,0 +1,37 @@
+/*!1.Tagname selector*/
+nav{
+    background-color: red;
+    height: 100px;
+}
+main{
+    height: 250px;
+    background-color: aqua;
+}
+/*h1{
+color: aliceblue;
+}
+*/
+/*! 2.Id selector # is important it for 1 para only*/
+/*2.id selector*/
+#logo{
+    color: antiquewhite;
+}
+section{
+    height: 250px;
+    background-color: rgb(255, 0, 179);
+}
+/*if i want 2 para only select then use class and but .class name*/
+/* 3.class selector*/
+.para{
+ color: blue;
+}
+/* 4.universal selector to select all must use * simple*/
+*{
+    text-align: center;
+    font-style: italic;
+
+}
+/* 5. group selector to select 2 or more tag or class or id anything to group together must use , simple*/
+p,#logo{
+    text-decoration: underline;
+}

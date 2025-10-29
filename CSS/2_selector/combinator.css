@@ -1,0 +1,20 @@
+#con1{
+    background-color: beige;
+    height: 200px;
+}
+/* 1.discendant selector*/
+#con1 #heading2{
+    color: rgb(241, 10, 126);
+}
+#con1 .box{
+    background-color: aquamarine;
+    height: 100px;
+
+}
+/* Direct child selector*/
+#con2>h2{
+    color: rgb(107, 11, 232);
+}
+#con2>.box>h2{
+    color: brown;
+}
