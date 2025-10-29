@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>colourtask</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+
+        }
+        .outer{
+            height: 100vh;
+            position: relative;
+           
+
+        }
+        button{
+             height: 50px;
+            width: 150px;
+            position: absolute;
+             font-weight: bold;
+                font-size: 14px;
+                text-transform: uppercase;
+
+        }
+        .b1{
+           
+            left: 0;
+            top: 0;
+             
+        }
+        .b2{
+             
+            right: 0;
+            top: 0;
+         
+        }
+        .b3{
+            
+              
+            left: 0;
+            bottom: 0;
+            
+
+        }
+        .b4{
+           
+            right: 0;
+            bottom: 0;
+             
+
+        }
+        .b5{
+          
+           left: 50%;
+           bottom: 50%;
+            
+        }
+        .dark{
+            background-color: black;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="outer" >
+        <button class="b1" onclick="b1('red')">red</button>
+        <button class="b2" onclick="b1('green')">green</button>
+        <button class="b3" onclick="b1('blue')">blue</button>
+        <button class="b4" onclick="b1('yellow')">yellow</button>
+        <button class="b5" onclick="changetheme()">changeTheme</button>
+    </div>
+    <script src="./colortask.js"></script>
+</body>
+</html>

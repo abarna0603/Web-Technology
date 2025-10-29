@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dom</title>
+    <style> 
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            height: 80px;
+            background-color: black;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+        }
+        nav>h1{
+            color: orangered;
+            cursor: pointer;
+        }
+        nav>ul{
+            display: flex;
+            gap: 15px;
+            
+            
+        }
+        nav>ul>li{
+            list-style:none ;
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+        }
+        h1:hover{
+          color: aqua;
+        }
+        .container{
+            height: 40vh;
+            width: 100vw;
+               display: flex;
+               justify-content: space-around;
+               background-color: aqua;
+            }
+            .box{
+                margin-top: 20px;
+                height: 200px;
+                width: 200px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                border-radius: 20px;
+                gap: 20px;
+                box-shadow: 0px 2px 4px black;
+                background-color: white;
+            }
+            .con2{
+                height: 200px;
+               
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                background-color: pink;
+                gap: 10px;
+                
+            }
+           .footer{
+            height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: black;
+            color: white;
+           }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <h1 id="logo">DOM</h1>
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+        <button class="btm">login</button>
+    </nav>
+   <div class="container">
+     <div class="box" >
+        <h2>I am box 1</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+     </div>
+     <div class="box">
+        <h2>I am box 2</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+     </div>
+     <div class="box">
+        
+     </div>
+   </div>
+    <section>
+        <h1>DOM example</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse, et?</p>
+        <button>know more</button>
+    </section>
+
+    <script src="./dom.js"></script>
+</body>
+</html>

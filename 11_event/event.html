@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        nav{
+            height: 10vh;
+
+            display: flex;
+             background-color: black;
+             color: white;
+            align-items: center;
+            justify-content: space-around;
+            text-transform: uppercase;
+        }
+        nav>ul{
+            width:400px;
+            display: flex;
+             justify-content: space-around;
+            align-items: center;
+           list-style: none;
+        }
+        nav>button{
+            height: 40px;
+            width: 100px;
+            background-color: red;
+            color: white;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        nav>button:hover{
+            background-color: rgb(219, 206, 24);
+        }
+        main{
+            height: 200px;
+            background-color: aliceblue;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <h2>event</h2>
+        <ul>
+            <li>event handler</li>
+            <li>event listener</li>
+        </ul>
+      <button onclick="login()">LOGIN</button>
+    </nav>
+     <main onmouseover="changeColor()" onmouseleave="changeColor2()">
+        <h1> Event In Javascript</h1>
+        <p>Lorem ipsum dolor sit amet..</p>
+        <button>Know More</button>
+     </main>
+      
+    <script src="./event.js"></script>
+</body>
+</html>
